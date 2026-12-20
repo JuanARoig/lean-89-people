@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" aria-labelledby="title description">
+  <title id="title">The last House seat crosses from Minnesota to New York at 89 additional people</title>
+  <desc id="description">A close-up of the priority scores. Adding 88 people to New York puts its 27th seat below Minnesota’s eighth. Adding 89 puts it just above. All other states stay fixed.</desc>
+  <rect width="960" height="404" fill="#102335" rx="14"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#f6f8ff">
+    <text x="32" y="43" font-size="25" font-weight="bold">Who gets seat 435?</text>
+    <text x="928" y="41" font-size="15" letter-spacing="1.3" text-anchor="end" fill="#c1d0e0">2020 HOUSE APPORTIONMENT</text>
+    <path d="M32 63H928 M178 332H910" stroke="#496074"/>
+    <g stroke="#2d4358" stroke-width="1.4">
+      <path d="M205 84V332"/>
+      <path d="M341 84V332"/>
+      <path d="M477 84V332"/>
+      <path d="M613 84V332"/>
+      <path d="M749 84V332"/>
+      <path d="M885 84V332"/>
+    </g>
+    <path d="M178 193H910" stroke="#ffbd78" stroke-width="3.2" stroke-dasharray="8 5"/>
+    <text x="32" y="185" font-size="18" font-weight="bold" fill="#ffbd78">Minnesota 8</text>
+    <text x="32" y="208" font-size="16" fill="#ffdbb4">762,997.7053</text>
+    <path d="M205 309.15L341 268.01L477 226.87L613 185.73L749 144.60L885 103.46" stroke="#71e2cb" fill="none" stroke-width="3.5"/>
+    <g fill="#71e2cb" stroke="#102335" stroke-width="3">
+      <circle cx="205" cy="309.15" r="7"/>
+      <circle cx="341" cy="268.01" r="7"/>
+      <circle cx="477" cy="226.87" r="7"/>
+      <circle cx="613" cy="185.73" r="10"/>
+      <circle cx="749" cy="144.60" r="7"/>
+      <circle cx="885" cy="103.46" r="7"/>
+    </g>
+    <circle cx="613" cy="185.73" r="15" fill="none" stroke="#71e2cb" stroke-width="2"/>
+    <g text-anchor="middle">
+      <text x="610" y="116" font-size="18" font-weight="bold" fill="#71e2cb">New York 27</text>
+      <text x="610" y="138" font-size="16" fill="#b5faed">762,997.7119</text>
+      <path d="M613 147V164 M477 245V260" stroke="#71e2cb" stroke-width="1.5"/>
+      <text x="477" y="280" font-size="16" fill="#b5faed">762,997.6742</text>
+      <text x="205" y="359" font-size="18" fill="#c3d2e1">+86</text>
+      <text x="341" y="359" font-size="18" fill="#c3d2e1">+87</text>
+      <text x="477" y="359" font-size="18" fill="#ffbd78" font-weight="bold">+88</text>
+      <text x="613" y="359" font-size="18" fill="#71e2cb" font-weight="bold">+89</text>
+      <text x="749" y="359" font-size="18" fill="#c3d2e1">+90</text>
+      <text x="885" y="359" font-size="18" fill="#c3d2e1">+91</text>
+      <text x="546" y="387" font-size="16" fill="#d0dce8">People added to New York alone</text>
+    </g>
+    <text x="32" y="312" font-size="14" fill="#a6bbcf">Priority values</text>
+    <text x="32" y="331" font-size="14" fill="#a6bbcf">shown rounded</text>
+  </g>
+</svg>

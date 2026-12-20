@@ -1,0 +1,21 @@
+name = "eighty-nine"
+version = "1.0.0"
+license = "LicenseRef-MITNC-1.0"
+defaultTargets = ["EightyNine", "seats"]
+testDriver = "Tests"
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "EightyNine"
+roots = ["Priority", "Apportion", "Census", "Threshold", "NextSeat", "Sensitivity", "Order", "EightyNine"]
+
+[[lean_exe]]
+name = "seats"
+root = "Main"
+
+[[lean_exe]]
+name = "Tests"
+root = "Tests"
